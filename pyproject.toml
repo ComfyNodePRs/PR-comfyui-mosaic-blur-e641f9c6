@@ -1,5 +1,5 @@
 [project]
-name = "mosaic-blur"
+name = "pixellatent-mosaic-blur"
 description = ""
 version = "1.0.0"
 license = {file = "LICENSE"} 
@@ -29,7 +29,7 @@ Documentation = "https://github.com/vjumpkung/comfyui-mosaic-blur/wiki"
 
 [tool.comfy]
 PublisherId = "vjumpkung"
-DisplayName = "comfyui-mosaic-blur"
+DisplayName = "comfyui-pixellatent-mosaic-blur"
 Icon = ""
 includes = [] 
 # "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
